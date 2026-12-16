@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F7F7F5</color>
+    <color name="surface">#EDEDE9</color>
+    <color name="text">#111315</color>
+    <color name="muted">#6B7280</color>
+    <color name="line">#E7E5E0</color>
+    <bool name="light_bars">true</bool>
+    <color name="link">#8A5A00</color>
+    <color name="tint">#FFEFC9</color>
+    <color name="accent">#FFB323</color>
+    <color name="on_accent">#111315</color>
+    <color name="icon_bg">#FFB323</color>
+</resources>
